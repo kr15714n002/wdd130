@@ -447,14 +447,18 @@ form input {
 }
 
 .contactusbut {
-    display: grid;
-    width: 100%;
-    padding: 10px;
+    border: 1px solid black;
+    text-align: center;
+    align-items: center;
+    background-color: lightgray;
+    width: 20%;
+    margin: 0 auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
 }
 
 .contactusbut a {
     text-decoration: none;
-    padding: 5px;
 }
 
 
